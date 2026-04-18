@@ -1,0 +1,4 @@
+# Articles directs — accessibles sans redirection SPA
+/actualites/* /actualites/:splat 200
+# Toutes les autres routes → SPA
+/* /index.html 200
